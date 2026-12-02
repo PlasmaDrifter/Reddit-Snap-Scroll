@@ -1,0 +1,13 @@
+# Build packages
+*.zip
+*.xpi
+web-ext-artifacts/
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.directory
+.idea/
+.vscode/

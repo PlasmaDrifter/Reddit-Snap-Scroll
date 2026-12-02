@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reddit Snap Scroll</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo-group">
+        <img src="icons/icon-32.png" alt="Reddit Snap Scroll" class="logo-icon" width="22" height="22">
+        <h1 class="title">Reddit Snap Scroll</h1>
+      </div>
+      <label class="switch" title="Enable or disable Reddit Snap Scroll">
+        <input type="checkbox" id="enabled">
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="card status-card">
+      <div class="status-info">
+        <span class="status-label">Current Tab</span>
+        <span class="status-value" id="tabStatus">Checking...</span>
+      </div>
+      <span class="status-pill" id="statusBadge">Reddit Only</span>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Snap Behavior</div>
+
+      <div class="mode-selector">
+        <button type="button" class="mode-btn active" data-mode="native" id="modeNative" title="Browser GPU compositor smooth scroll (zero main-thread hitches)">Compositor</button>
+        <button type="button" class="mode-btn" data-mode="smooth" id="modeSmooth" title="Custom timed glide using the Snap Animation slider">Timed</button>
+        <button type="button" class="mode-btn" data-mode="instant" id="modeInstant" title="Immediate snap with no animation">Instant</button>
+      </div>
+
+      <div class="control-row" id="durationRow">
+        <div class="control-label-group">
+          <label for="snapDuration">Snap Animation</label>
+          <span class="badge-value" id="snapDurationVal">480 ms</span>
+        </div>
+        <input type="range" id="snapDuration" min="60" max="600" step="10" value="480">
+      </div>
+
+      <div class="control-row">
+        <div class="control-label-group">
+          <label for="topPadding">Gap Below Header</label>
+          <span class="badge-value" id="topPaddingVal">2 px</span>
+        </div>
+        <input type="range" id="topPadding" min="0" max="32" step="2" value="2">
+      </div>
+
+      <div class="control-row">
+        <div class="control-label-group">
+          <label for="minPeekPx">Bottom Peek Threshold</label>
+          <span class="badge-value" id="minPeekPxVal">4 px</span>
+        </div>
+        <input type="range" id="minPeekPx" min="4" max="80" step="4" value="4">
+      </div>
+
+      <div class="control-row">
+        <div class="control-label-group">
+          <label for="cooldownMs">Bounce Cooldown</label>
+          <span class="badge-value" id="cooldownMsVal">0 ms</span>
+        </div>
+        <input type="range" id="cooldownMs" min="0" max="400" step="20" value="0">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Filters &amp; Overrides</div>
+
+      <div class="toggle-row">
+        <div class="toggle-text">
+          <div class="toggle-label">Fast Scroll Passthrough</div>
+          <div class="toggle-subtext">Continuous rapid ticks scroll freely without hitching</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="fastScrollBypass">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <div class="toggle-text">
+          <div class="toggle-label">Skip Promoted / Ad Posts</div>
+          <div class="toggle-subtext">Do not snap sponsored ad cards to top</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="skipAds">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <div class="toggle-text">
+          <div class="toggle-label">Hold Alt for Normal Scroll</div>
+          <div class="toggle-subtext">Bypass snapping temporarily while Alt is held</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="altBypass">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button type="button" class="btn-text" id="btnReset">Reset Defaults</button>
+      <span class="version-tag">v1.0</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
