@@ -59,11 +59,6 @@ Whenever a post is partially visible at the bottom edge of your viewport, a sing
    - Click **Load Temporary Add-on...** and select `manifest.json` (or the `.zip`).
 3. For builds requiring signed extensions in standard release channels, submit or install the signed AMO package (note: release `.xpi` archives built directly from source are unsigned unless signed via AMO).
 
-### Packaging Locally
-```bash
-zip -r reddit-snap-scroll-v1.0.zip manifest.json content.js popup.html popup.css popup.js icons/
-```
-
 ---
 
 ## License
