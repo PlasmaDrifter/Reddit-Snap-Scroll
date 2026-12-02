@@ -61,10 +61,8 @@ Whenever a post is partially visible at the bottom edge of your viewport, a sing
 
 ### Packaging Locally
 ```bash
-chmod +x build.sh
-./build.sh
+zip -r reddit-snap-scroll-v1.0.zip manifest.json content.js popup.html popup.css popup.js icons/
 ```
-This builds `reddit-snap-scroll-v1.0.zip` and `reddit-snap-scroll.xpi`.
 
 ---
 

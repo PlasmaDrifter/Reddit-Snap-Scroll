@@ -1,7 +1,11 @@
-# Build packages
+# Build packages and local AMO submission assets
 *.zip
 *.xpi
 web-ext-artifacts/
+amo-assets/
+AMO_PUBLISHING.md
+RELEASE_NOTES.md
+build.sh
 
 # OS and Editor files
 .DS_Store
