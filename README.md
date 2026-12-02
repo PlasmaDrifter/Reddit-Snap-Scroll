@@ -68,42 +68,6 @@ This builds `reddit-snap-scroll-v1.0.zip` and `reddit-snap-scroll.xpi`.
 
 ---
 
-## Project Structure
-
-```text
-reddit-snap-scroll/
-├── manifest.json
-├── content.js
-├── popup.html
-├── popup.css
-├── popup.js
-├── build.sh
-├── icons/
-│   ├── icon-16.png
-│   ├── icon-32.png
-│   ├── icon-48.png
-│   ├── icon-96.png
-│   └── icon-128.png
-├── amo-assets/
-│   ├── amo-icon.svg
-│   ├── amo-icon-128.png
-│   ├── amo-icon-256.png
-│   └── amo-icon-512.png
-├── AMO_PUBLISHING.md
-├── RELEASE_NOTES.md
-├── LICENSE
-└── README.md
-```
-
----
-
-## Privacy & Security
-
-- Runs 100% locally in your browser using `browser.storage.local`.
-- Zero analytics, zero telemetry, zero remote requests, and declared `"data_collection_permissions": { "required": ["none"] }`.
-
----
-
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details.
