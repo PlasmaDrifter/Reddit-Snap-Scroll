@@ -2,7 +2,7 @@
 
 **Snap partially hidden bottom posts to the top of Reddit feeds on a single downward scroll wheel tick.**
 
-[![Firefox Add-on](https://img.shields.io/badge/Firefox-WebExtension%20MV3-FF7139?logo=firefox-browser&logoColor=white)](https://github.com/PlasmaDrifter/Reddit-Snap-Scroll)
+[![Firefox Add-ons](https://img.shields.io/badge/Firefox%20Add--ons-Install-FF7139?logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/reddit-snap-scroll/)
 [![Version](https://img.shields.io/badge/version-v1.0-38BDF8)](https://github.com/PlasmaDrifter/Reddit-Snap-Scroll/releases/tag/v1.0)
 [![License](https://img.shields.io/badge/license-MIT-22C55E)](LICENSE)
 [![Reddit](https://img.shields.io/badge/Reddit-Feeds%20Supported-FF4500?logo=reddit&logoColor=white)](https://www.reddit.com)
@@ -52,12 +52,19 @@ Whenever a post is partially visible at the bottom edge of your viewport, a sing
 
 ## Installation
 
+### From Firefox Add-ons (Recommended)
+Requires **Firefox 142.0+** or **Zen Browser**.
+
+1. Visit the [Reddit Snap Scroll listing on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/reddit-snap-scroll/) in Firefox or Zen Browser.
+2. Click **Add to Firefox** and confirm the installation prompt.
+3. Open any Reddit feed (for example, `https://www.reddit.com`) and click the **Reddit Snap Scroll** toolbar icon to customize snap behavior or filters.
+
 ### From GitHub Releases (`.xpi` / Temporary Load)
 1. Download `reddit-snap-scroll.xpi` or `reddit-snap-scroll-v1.0.zip` from [Releases](https://github.com/PlasmaDrifter/Reddit-Snap-Scroll/releases).
 2. For temporary testing in Firefox or Zen Browser:
    - Open `about:debugging#/runtime/this-firefox`.
    - Click **Load Temporary Add-on...** and select `manifest.json` (or the `.zip`).
-3. For builds requiring signed extensions in standard release channels, submit or install the signed AMO package (note: release `.xpi` archives built directly from source are unsigned unless signed via AMO).
+3. Note that `.xpi` archives in GitHub Releases are unsigned; standard Firefox release channels require installing the signed add-on from [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/reddit-snap-scroll/).
 
 ---
 
